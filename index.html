@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFlow | Casriye Ganacsigaaga</title>
+    <style>
+        :root {
+            --primary: #007bff;
+            --dark: #121212;
+            --light: #f8f9fa;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--light);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: var(--dark);
+            color: var(--white);
+            padding: 3rem 0;
+            text-align: center;
+            border-bottom: 4px solid var(--primary);
+        }
+        header h1 { margin: 0; font-size: 2.8rem; letter-spacing: 1px; }
+        header p { color: var(--primary); font-weight: bold; font-size: 1.2rem; margin-top: 10px; }
+
+        .container { width: 90%; max-width: 1100px; margin: auto; overflow: hidden; padding: 2rem 0; }
+
+        /* Qaybta Sida loo shaqeeyo */
+        .how-it-works {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            border-left: 5px solid var(--primary);
+        }
+        .how-it-works h2 { margin-top: 0; color: var(--dark); }
+        .how-it-works ul { padding-left: 20px; }
+        .how-it-works li { margin-bottom: 12px; font-size: 1.05rem; }
+
+        /* Services Grid */
+        .services { display: flex; gap: 25px; flex-wrap: wrap; justify-content: center; margin-top: 2rem; }
+        .card {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            width: 320px;
+            text-align: center;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #eee;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.12); }
+        .card h3 { color: var(--dark); font-size: 1.6rem; margin-bottom: 0.5rem; }
+        .price { font-size: 2rem; font-weight: 800; color: var(--primary); margin: 1rem 0; }
+        .features { list-style: none; padding: 0; margin-bottom: 2rem; text-align: left; flex-grow: 1; }
+        .features li { margin-bottom: 12px; padding-left: 25px; position: relative; }
+        .features li::before { content: "✓"; position: absolute; left: 0; color: var(--primary); font-weight: bold; }
+        .features li.no::before { content: "×"; color: #dc3545; }
+
+        .btn {
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s;
+            display: block;
+        }
+        .btn:hover { background: #0056b3; }
+
+        footer { background: var(--dark); color: var(--white); text-align: center; padding: 2rem; margin-top: 4rem; }
+        .highlight { color: var(--primary); }
+
+        @media (max-width: 768px) {
+            .card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechFlow <span class="highlight">Solutions</span></h1>
+        <p>Automation & Digital Growth for Your Business</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="how-it-works">
+            <h2>Aqri ka hor intaanad dalban:</h2>
+            <p>Si aan shaqadaada u bilowno si degdeg ah, fadlan raac talaabooyinkan:</p>
+            <ul>
+                <li><strong>1. Diyaari Xogta:</strong> Samee file (Excel/CSV) ama Google Sheet ay ku qoran yihiin badeecadaada iyo qiimaheeda.</li>
+                <li><strong>2. Link-ga ama File-ka:</strong> Hubi in Link-ga xogtaadu uu yahay "Public" si aan u akhrino, ama soo geli file-ka foomka dhexdiisa.</li>
+                <li><strong>3. Buuxi Foomka:</strong> Dooro qorshaha hoose, ka dibna foomka ku lifaaq xogtaada.</li>
+            </ul>
+        </div>
+
+        <h2 style="text-align: center; margin-bottom: 2rem;">Dooro Qorshaha ku habboon Ganacsigaaga</h2>
+        
+        <div class="services">
+            <div class="card">
+                <h3>Starter Bot</h3>
+                <div class="price">$39.99</div>
+                <ul class="features">
+                    <li>WhatsApp/Telegram Bot</li>
+                    <li>Jawaabo toos ah (Auto-reply)</li>
+                    <li>Maareynta Dalabaadka</li>
+                    <li class="no">Website Catalog</li>
+                </ul>
+                <a href="https://forms.gle/apWJ4YKsBYYzgz9A7" target="_blank" class="btn">Hadda Dalbo</a>
+            </div>
+
+            <div class="card" style="border: 2px solid var(--primary); position: relative;">
+                <span style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold;">Ugu Doorasho Badan</span>
+                <h3>Business Plus</h3>
+                <div class="price">$79.99</div>
+                <ul class="features">
+                    <li>WhatsApp Bot Tayo sare leh</li>
+                    <li>Website Hal bog ah (Catalog)</li>
+                    <li>Soo bandhigista badeecada</li>
+                    <li>QR Code gaar ah</li>
+                </ul>
+                <a href="https://forms.gle/apWJ4YKsBYYzgz9A7" target="_blank" class="btn">Hadda Dalbo</a>
+            </div>
+
+            <div class="card">
+                <h3>Premium Pro</h3>
+                <div class="price">$159.99</div>
+                <ul class="features">
+                    <li>System Dhammaystiran</li>
+                    <li>Website Casri ah (Multi-page)</li>
+                    <li>Bot leh Advanced Logic</li>
+                    <li>Dayactir & Taageero (3 Bilood)</li>
+                </ul>
+                <a href="https://forms.gle/apWJ4YKsBYYzgz9A7" target="_blank" class="btn">Hadda Dalbo</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 TechFlow Solutions. Xirfad iyo Casriyeyn.</p>
+        <p style="font-size: 0.8rem; opacity: 0.7;">Developed by your professional brand.</p>
+    </footer>
+
+</body>
+</html>
